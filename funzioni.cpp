@@ -1,5 +1,5 @@
 /*
-Mettiamo insieme array di struct e funzioni e passaggio dei parametri
+Mettiamo insieme array di struct e funzioni e passaggio dei parametri.
 */
 
 #include <iostream>

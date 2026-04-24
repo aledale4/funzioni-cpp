@@ -11,9 +11,9 @@ Il programma mostra come mettere insieme alcuni concetti fondamentali del lingua
 - passaggio per riferimento con `&`
 - ordinamento di un array in base a un campo della struct
 
-## Finalita didattica
+## Finalità didattica
 
-L'obiettivo del programma e' aiutare gli studenti a comprendere come organizzare dati collegati tra loro.
+L'obiettivo del programma è aiutare gli studenti a comprendere come organizzare dati collegati tra loro.
 
 Nel programma viene definita una struct `Prodotto`:
 
@@ -25,7 +25,7 @@ struct Prodotto {
 };
 ```
 
-Ogni prodotto e' quindi composto da tre informazioni:
+Ogni prodotto è quindi composto da tre informazioni:
 
 - marca
 - modello
@@ -39,7 +39,7 @@ Prodotto v[MAXDIM];
 
 La variabile `n` indica quanti prodotti sono stati effettivamente inseriti.
 
-## Funzionalita del programma
+## Funzionalità del programma
 
 Il programma presenta un menu testuale con tre operazioni principali:
 
@@ -50,11 +50,11 @@ Il programma presenta un menu testuale con tre operazioni principali:
    Mostra l'elenco dei prodotti inseriti.
 
 3. **Ordina**
-   Ordina i prodotti in base al prezzo, dal piu' economico al piu' costoso.
+   Ordina i prodotti in base al prezzo, dal più economico al più costoso.
 
 ## Il passaggio per riferimento
 
-Uno degli aspetti piu' importanti del programma e' la funzione:
+Uno degli aspetti più importanti del programma è la funzione:
 
 ```cpp
 void aggiungi(Prodotto v[], int &num)
@@ -68,7 +68,7 @@ int &num
 
 indica un passaggio per riferimento.
 
-Questo significa che `num` non e' una copia della variabile `n` del `main()`, ma e' un altro nome per la stessa variabile.
+Questo significa che `num` non è una copia della variabile `n` del `main()`, ma è un altro nome per la stessa variabile.
 
 Quando dentro la funzione viene eseguita l'istruzione:
 
@@ -78,9 +78,9 @@ num++;
 
 viene modificata davvero la variabile `n` presente nel `main()`.
 
-Questo e' necessario perche', dopo aver inserito un nuovo prodotto, il programma deve ricordare che il numero di prodotti presenti e' aumentato.
+Questo è necessario perché, dopo aver inserito un nuovo prodotto, il programma deve ricordare che il numero di prodotti presenti è aumentato.
 
-## Perche usare una struct
+## Perché usare una struct
 
 La `struct` permette di rappresentare un prodotto come un insieme ordinato di dati.
 
@@ -92,13 +92,13 @@ string modelli[MAXDIM];
 float prezzi[MAXDIM];
 ```
 
-si puo' usare un unico array di prodotti:
+si può usare un unico array di prodotti:
 
 ```cpp
 Prodotto v[MAXDIM];
 ```
 
-Questo rende il codice piu' ordinato, leggibile e vicino al modo in cui i dati vengono rappresentati nella realta'.
+Questo rende il codice più ordinato, leggibile e vicino al modo in cui i dati vengono rappresentati nella realtà.
 
 ## Concetti introdotti
 
@@ -136,8 +136,8 @@ Il programma mostra un menu simile al seguente:
 Cosa scegli?
 ```
 
-Lo studente puo' inserire piu' prodotti, visualizzarli e poi ordinarli in base al prezzo.
+Lo studente può inserire più prodotti, visualizzarli e poi ordinarli in base al prezzo.
 
 ## Destinatari
 
-Il programma e' pensato per studenti di informatica della classe terza che stanno imparando a usare strutture dati semplici e funzioni in C++.
+Il programma è pensato per studenti di informatica della classe terza che stanno imparando a usare strutture dati semplici e funzioni in C++.
